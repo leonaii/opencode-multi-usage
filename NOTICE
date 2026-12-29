@@ -1,0 +1,25 @@
+opencode-multi-usage
+Copyright 2026 leonai
+
+This plugin is licensed under the MIT License (see LICENSE), except for the
+portions listed below, which are derived from Paseo's built-in
+opencode-go-usage-source plugin and are licensed under the Apache License,
+Version 2.0 (see LICENSE-APACHE-2.0).
+
+Paseo
+Copyright (c) 2025-present Mohamed Boudra
+Source: https://github.com/getpaseo/paseo (plugins/opencode-go-usage-source)
+
+Derived and modified portions:
+- server/console.ts: the Console Go status endpoint schema and meter mapping,
+  adapted to use this plugin's timeout helper.
+- server/usage.ts: the Key reading flow (Console meters first, then the usage
+  API) and its response parsing, adapted to this plugin's account settings and
+  no-subscription handling.
+- server/local.ts: the local OpenCode login layout and store selection,
+  adapted to return only the single credential Paseo's built-in card displays.
+- shared/input.ts and tests: the usage-source input contract and fixtures
+  follow the built-in plugin's tests.
+
+These portions are modified for opencode-multi-usage and remain available under
+the Apache License, Version 2.0.
